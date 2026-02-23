@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "mssql": "^12.2.0",
+    "tabulator-tables": "^6.3.1",
+    "xlsx": "^0.18.5"
+  }
+}
